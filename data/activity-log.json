@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261114160040-4",
-    "timestamp": "2026-11-14T16:00:40Z",
-    "date": "2026-11-14",
-    "scope": "perf(ui)",
-    "action": "optimize 60fps WebGL canvas draw calls and shader buffers",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261114160640-5",
     "timestamp": "2026-11-14T16:06:40Z",
     "date": "2026-11-14",
@@ -3997,6 +3989,14 @@
     "date": "2026-11-29",
     "scope": "refactor(storage)",
     "action": "refine atomic daily streak state persistence",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261129204547-3",
+    "timestamp": "2026-11-29T20:45:47Z",
+    "date": "2026-11-29",
+    "scope": "chore(deps)",
+    "action": "sync neural embedding dependencies and cache layers",
     "author": "IshaanYK"
   }
 ]
