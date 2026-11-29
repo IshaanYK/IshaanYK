@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261114091823-12",
-    "timestamp": "2026-11-14T09:18:23Z",
-    "date": "2026-11-14",
-    "scope": "perf(ui)",
-    "action": "optimize 60fps WebGL canvas draw calls and shader buffers",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261114092424-13",
     "timestamp": "2026-11-14T09:24:24Z",
     "date": "2026-11-14",
@@ -3997,6 +3989,14 @@
     "date": "2026-11-29",
     "scope": "feat(voice)",
     "action": "tune low-latency audio stream buffer for conversational agent",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261129132958-6",
+    "timestamp": "2026-11-29T13:29:58Z",
+    "date": "2026-11-29",
+    "scope": "test(eval)",
+    "action": "expand integration test suite for cross-agent communication",
     "author": "IshaanYK"
   }
 ]
