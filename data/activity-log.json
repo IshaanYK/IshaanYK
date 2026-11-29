@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261114194113-3",
-    "timestamp": "2026-11-14T19:41:13Z",
-    "date": "2026-11-14",
-    "scope": "test(eval)",
-    "action": "expand integration test suite for cross-agent communication",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261114194614-4",
     "timestamp": "2026-11-14T19:46:14Z",
     "date": "2026-11-14",
@@ -3994,6 +3986,14 @@
   {
     "id": "act-20261129214051-11",
     "timestamp": "2026-11-29T21:40:51Z",
+    "date": "2026-11-29",
+    "scope": "perf(core)",
+    "action": "accelerate token budget compression algorithm",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261129214552-12",
+    "timestamp": "2026-11-29T21:45:52Z",
     "date": "2026-11-29",
     "scope": "perf(core)",
     "action": "accelerate token budget compression algorithm",
