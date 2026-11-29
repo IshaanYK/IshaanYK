@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261114083520-6",
-    "timestamp": "2026-11-14T08:35:20Z",
-    "date": "2026-11-14",
-    "scope": "perf(core)",
-    "action": "accelerate token budget compression algorithm",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261114084220-7",
     "timestamp": "2026-11-14T08:42:20Z",
     "date": "2026-11-14",
@@ -3997,6 +3989,14 @@
     "date": "2026-11-29",
     "scope": "fix(telemetry)",
     "action": "stabilize heartbeat monitoring and background task scheduling",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261129032146-9",
+    "timestamp": "2026-11-29T03:21:46Z",
+    "date": "2026-11-29",
+    "scope": "perf(db)",
+    "action": "index contribution records for sub-millisecond query execution",
     "author": "IshaanYK"
   }
 ]
