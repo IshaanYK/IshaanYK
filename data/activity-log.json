@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261114194614-4",
-    "timestamp": "2026-11-14T19:46:14Z",
-    "date": "2026-11-14",
-    "scope": "feat(voice)",
-    "action": "tune low-latency audio stream buffer for conversational agent",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261114195214-5",
     "timestamp": "2026-11-14T19:52:14Z",
     "date": "2026-11-14",
@@ -3997,6 +3989,14 @@
     "date": "2026-11-29",
     "scope": "perf(core)",
     "action": "accelerate token budget compression algorithm",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261129215453-13",
+    "timestamp": "2026-11-29T21:54:53Z",
+    "date": "2026-11-29",
+    "scope": "feat(engine)",
+    "action": "add adaptive context window compaction for long-running workflows",
     "author": "IshaanYK"
   }
 ]
