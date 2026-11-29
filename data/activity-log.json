@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261114163542-9",
-    "timestamp": "2026-11-14T16:35:42Z",
-    "date": "2026-11-14",
-    "scope": "feat(skills)",
-    "action": "register dynamic agent capabilities and custom tooling hooks",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261114164543-10",
     "timestamp": "2026-11-14T16:45:43Z",
     "date": "2026-11-14",
@@ -3997,6 +3989,14 @@
     "date": "2026-11-29",
     "scope": "refactor(pipeline)",
     "action": "streamline asynchronous tool invocation pipeline",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261129211850-8",
+    "timestamp": "2026-11-29T21:18:50Z",
+    "date": "2026-11-29",
+    "scope": "feat(skills)",
+    "action": "register dynamic agent capabilities and custom tooling hooks",
     "author": "IshaanYK"
   }
 ]
