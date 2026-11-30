@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261115012339-3",
-    "timestamp": "2026-11-15T01:23:39Z",
-    "date": "2026-11-15",
-    "scope": "fix(runtime)",
-    "action": "patch edge-case exception in parallel subagent dispatcher",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261115013140-4",
     "timestamp": "2026-11-15T01:31:40Z",
     "date": "2026-11-15",
@@ -3997,6 +3989,14 @@
     "date": "2026-11-30",
     "scope": "chore(deps)",
     "action": "sync neural embedding dependencies and cache layers",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261130034047-13",
+    "timestamp": "2026-11-30T03:40:47Z",
+    "date": "2026-11-30",
+    "scope": "perf(core)",
+    "action": "accelerate token budget compression algorithm",
     "author": "IshaanYK"
   }
 ]
