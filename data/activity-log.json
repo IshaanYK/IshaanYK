@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261115015842-8",
-    "timestamp": "2026-11-15T01:58:42Z",
-    "date": "2026-11-15",
-    "scope": "feat(voice)",
-    "action": "tune low-latency audio stream buffer for conversational agent",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261115020342-9",
     "timestamp": "2026-11-15T02:03:42Z",
     "date": "2026-11-15",
@@ -3997,6 +3989,14 @@
     "date": "2026-11-30",
     "scope": "feat(engine)",
     "action": "add adaptive context window compaction for long-running workflows",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261130152046-4",
+    "timestamp": "2026-11-30T15:20:46Z",
+    "date": "2026-11-30",
+    "scope": "refactor(storage)",
+    "action": "refine atomic daily streak state persistence",
     "author": "IshaanYK"
   }
 ]
