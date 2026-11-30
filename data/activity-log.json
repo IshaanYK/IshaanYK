@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261114203417-11",
-    "timestamp": "2026-11-14T20:34:17Z",
-    "date": "2026-11-14",
-    "scope": "fix(runtime)",
-    "action": "patch edge-case exception in parallel subagent dispatcher",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261114204318-12",
     "timestamp": "2026-11-14T20:43:18Z",
     "date": "2026-11-14",
@@ -3997,6 +3989,14 @@
     "date": "2026-11-30",
     "scope": "feat(hud)",
     "action": "tune real-time RPG status HUD stats and aura indicators",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261130025844-7",
+    "timestamp": "2026-11-30T02:58:44Z",
+    "date": "2026-11-30",
+    "scope": "test(eval)",
+    "action": "expand integration test suite for cross-agent communication",
     "author": "IshaanYK"
   }
 ]
