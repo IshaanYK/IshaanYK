@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261116061849-3",
-    "timestamp": "2026-11-16T06:18:49Z",
-    "date": "2026-11-16",
-    "scope": "perf(db)",
-    "action": "index contribution records for sub-millisecond query execution",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261116062550-4",
     "timestamp": "2026-11-16T06:25:50Z",
     "date": "2026-11-16",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-03",
     "scope": "fix(telemetry)",
     "action": "stabilize heartbeat monitoring and background task scheduling",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261203081241-8",
+    "timestamp": "2026-12-03T08:12:41Z",
+    "date": "2026-12-03",
+    "scope": "refactor(memory)",
+    "action": "enhance episodic memory pruning and retrieval weights",
     "author": "IshaanYK"
   }
 ]
