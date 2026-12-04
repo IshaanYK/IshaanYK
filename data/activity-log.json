@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261116184313-9",
-    "timestamp": "2026-11-16T18:43:13Z",
-    "date": "2026-11-16",
-    "scope": "feat(engine)",
-    "action": "add adaptive context window compaction for long-running workflows",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261116184814-10",
     "timestamp": "2026-11-16T18:48:14Z",
     "date": "2026-11-16",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-04",
     "scope": "chore(deps)",
     "action": "sync neural embedding dependencies and cache layers",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261204150752-7",
+    "timestamp": "2026-12-04T15:07:52Z",
+    "date": "2026-12-04",
+    "scope": "feat(skills)",
+    "action": "register dynamic agent capabilities and custom tooling hooks",
     "author": "IshaanYK"
   }
 ]
