@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261116065552-8",
-    "timestamp": "2026-11-16T06:55:52Z",
-    "date": "2026-11-16",
-    "scope": "fix(telemetry)",
-    "action": "stabilize heartbeat monitoring and background task scheduling",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261116070252-9",
     "timestamp": "2026-11-16T07:02:52Z",
     "date": "2026-11-16",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-04",
     "scope": "fix(runtime)",
     "action": "patch edge-case exception in parallel subagent dispatcher",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261204060703-4",
+    "timestamp": "2026-12-04T06:07:03Z",
+    "date": "2026-12-04",
+    "scope": "fix(telemetry)",
+    "action": "stabilize heartbeat monitoring and background task scheduling",
     "author": "IshaanYK"
   }
 ]
