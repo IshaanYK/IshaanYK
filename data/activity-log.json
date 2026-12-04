@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261116185914-11",
-    "timestamp": "2026-11-16T18:59:14Z",
-    "date": "2026-11-16",
-    "scope": "feat(voice)",
-    "action": "tune low-latency audio stream buffer for conversational agent",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261117015009-1",
     "timestamp": "2026-11-17T01:50:09Z",
     "date": "2026-11-17",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-04",
     "scope": "perf(db)",
     "action": "index contribution records for sub-millisecond query execution",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261204152253-9",
+    "timestamp": "2026-12-04T15:22:53Z",
+    "date": "2026-12-04",
+    "scope": "refactor(pipeline)",
+    "action": "streamline asynchronous tool invocation pipeline",
     "author": "IshaanYK"
   }
 ]
