@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261117224120-14",
-    "timestamp": "2026-11-17T22:41:20Z",
-    "date": "2026-11-17",
-    "scope": "perf(db)",
-    "action": "index contribution records for sub-millisecond query execution",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261118023814-1",
     "timestamp": "2026-11-18T02:38:14Z",
     "date": "2026-11-18",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-05",
     "scope": "refactor(memory)",
     "action": "enhance episodic memory pruning and retrieval weights",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261205173338-9",
+    "timestamp": "2026-12-05T17:33:38Z",
+    "date": "2026-12-05",
+    "scope": "perf(ui)",
+    "action": "optimize 60fps WebGL canvas draw calls and shader buffers",
     "author": "IshaanYK"
   }
 ]
