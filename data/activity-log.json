@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261117134143-8",
-    "timestamp": "2026-11-17T13:41:43Z",
-    "date": "2026-11-17",
-    "scope": "fix(runtime)",
-    "action": "patch edge-case exception in parallel subagent dispatcher",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261117134744-9",
     "timestamp": "2026-11-17T13:47:44Z",
     "date": "2026-11-17",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-05",
     "scope": "feat(voice)",
     "action": "tune low-latency audio stream buffer for conversational agent",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261205074609-5",
+    "timestamp": "2026-12-05T07:46:09Z",
+    "date": "2026-12-05",
+    "scope": "refactor(pipeline)",
+    "action": "streamline asynchronous tool invocation pipeline",
     "author": "IshaanYK"
   }
 ]
