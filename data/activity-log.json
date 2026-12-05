@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261117221318-10",
-    "timestamp": "2026-11-17T22:13:18Z",
-    "date": "2026-11-17",
-    "scope": "perf(ui)",
-    "action": "optimize 60fps WebGL canvas draw calls and shader buffers",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261117222019-11",
     "timestamp": "2026-11-17T22:20:19Z",
     "date": "2026-11-17",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-05",
     "scope": "chore(deps)",
     "action": "sync neural embedding dependencies and cache layers",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261205170536-5",
+    "timestamp": "2026-12-05T17:05:36Z",
+    "date": "2026-12-05",
+    "scope": "perf(ui)",
+    "action": "optimize 60fps WebGL canvas draw calls and shader buffers",
     "author": "IshaanYK"
   }
 ]
