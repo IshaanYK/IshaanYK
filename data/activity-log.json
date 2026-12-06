@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261118031717-7",
-    "timestamp": "2026-11-18T03:17:17Z",
-    "date": "2026-11-18",
-    "scope": "refactor(memory)",
-    "action": "enhance episodic memory pruning and retrieval weights",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261118032718-8",
     "timestamp": "2026-11-18T03:27:18Z",
     "date": "2026-11-18",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-06",
     "scope": "docs(readme)",
     "action": "update autonomous agent benchmark metrics and system architecture",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261206003116-7",
+    "timestamp": "2026-12-06T00:31:16Z",
+    "date": "2026-12-06",
+    "scope": "feat(voice)",
+    "action": "tune low-latency audio stream buffer for conversational agent",
     "author": "IshaanYK"
   }
 ]
