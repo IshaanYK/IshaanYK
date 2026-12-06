@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261118024915-3",
-    "timestamp": "2026-11-18T02:49:15Z",
-    "date": "2026-11-18",
-    "scope": "perf(core)",
-    "action": "accelerate token budget compression algorithm",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261118025716-4",
     "timestamp": "2026-11-18T02:57:16Z",
     "date": "2026-11-18",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-06",
     "scope": "refactor(storage)",
     "action": "refine atomic daily streak state persistence",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261206000214-3",
+    "timestamp": "2026-12-06T00:02:14Z",
+    "date": "2026-12-06",
+    "scope": "fix(runtime)",
+    "action": "patch edge-case exception in parallel subagent dispatcher",
     "author": "IshaanYK"
   }
 ]
