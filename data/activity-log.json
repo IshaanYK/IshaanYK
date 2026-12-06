@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261118213344-3",
-    "timestamp": "2026-11-18T21:33:44Z",
-    "date": "2026-11-18",
-    "scope": "refactor(memory)",
-    "action": "enhance episodic memory pruning and retrieval weights",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261118214145-4",
     "timestamp": "2026-11-18T21:41:45Z",
     "date": "2026-11-18",
@@ -3994,6 +3986,14 @@
   {
     "id": "act-20261206172046-10",
     "timestamp": "2026-12-06T17:20:46Z",
+    "date": "2026-12-06",
+    "scope": "perf(db)",
+    "action": "index contribution records for sub-millisecond query execution",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261206172947-11",
+    "timestamp": "2026-12-06T17:29:47Z",
     "date": "2026-12-06",
     "scope": "perf(db)",
     "action": "index contribution records for sub-millisecond query execution",
