@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261119125848-2",
-    "timestamp": "2026-11-19T12:58:48Z",
-    "date": "2026-11-19",
-    "scope": "feat(skills)",
-    "action": "register dynamic agent capabilities and custom tooling hooks",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261119130648-3",
     "timestamp": "2026-11-19T13:06:48Z",
     "date": "2026-11-19",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-07",
     "scope": "feat(skills)",
     "action": "register dynamic agent capabilities and custom tooling hooks",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261207083015-9",
+    "timestamp": "2026-12-07T08:30:15Z",
+    "date": "2026-12-07",
+    "scope": "feat(engine)",
+    "action": "add adaptive context window compaction for long-running workflows",
     "author": "IshaanYK"
   }
 ]
