@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261120030846-3",
-    "timestamp": "2026-11-20T03:08:46Z",
-    "date": "2026-11-20",
-    "scope": "perf(core)",
-    "action": "accelerate token budget compression algorithm",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261120031746-4",
     "timestamp": "2026-11-20T03:17:46Z",
     "date": "2026-11-20",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-08",
     "scope": "perf(db)",
     "action": "index contribution records for sub-millisecond query execution",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261208105730-5",
+    "timestamp": "2026-12-08T10:57:30Z",
+    "date": "2026-12-08",
+    "scope": "feat(skills)",
+    "action": "register dynamic agent capabilities and custom tooling hooks",
     "author": "IshaanYK"
   }
 ]
