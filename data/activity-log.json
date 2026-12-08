@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261120124805-6",
-    "timestamp": "2026-11-20T12:48:05Z",
-    "date": "2026-11-20",
-    "scope": "feat(hud)",
-    "action": "tune real-time RPG status HUD stats and aura indicators",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261120125506-7",
     "timestamp": "2026-11-20T12:55:06Z",
     "date": "2026-11-20",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-08",
     "scope": "docs(readme)",
     "action": "update autonomous agent benchmark metrics and system architecture",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261208230324-7",
+    "timestamp": "2026-12-08T23:03:24Z",
+    "date": "2026-12-08",
+    "scope": "feat(engine)",
+    "action": "add adaptive context window compaction for long-running workflows",
     "author": "IshaanYK"
   }
 ]
