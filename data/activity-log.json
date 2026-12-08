@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261120123004-3",
-    "timestamp": "2026-11-20T12:30:04Z",
-    "date": "2026-11-20",
-    "scope": "refactor(memory)",
-    "action": "enhance episodic memory pruning and retrieval weights",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261120123804-4",
     "timestamp": "2026-11-20T12:38:04Z",
     "date": "2026-11-20",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-08",
     "scope": "feat(voice)",
     "action": "tune low-latency audio stream buffer for conversational agent",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261208224223-4",
+    "timestamp": "2026-12-08T22:42:23Z",
+    "date": "2026-12-08",
+    "scope": "fix(runtime)",
+    "action": "patch edge-case exception in parallel subagent dispatcher",
     "author": "IshaanYK"
   }
 ]
