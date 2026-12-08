@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261119221116-9",
-    "timestamp": "2026-11-19T22:11:16Z",
-    "date": "2026-11-19",
-    "scope": "perf(core)",
-    "action": "accelerate token budget compression algorithm",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261119221917-10",
     "timestamp": "2026-11-19T22:19:17Z",
     "date": "2026-11-19",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-08",
     "scope": "refactor(pipeline)",
     "action": "streamline asynchronous tool invocation pipeline",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261208000623-12",
+    "timestamp": "2026-12-08T00:06:23Z",
+    "date": "2026-12-08",
+    "scope": "feat(hud)",
+    "action": "tune real-time RPG status HUD stats and aura indicators",
     "author": "IshaanYK"
   }
 ]
