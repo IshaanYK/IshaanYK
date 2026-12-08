@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261120123804-4",
-    "timestamp": "2026-11-20T12:38:04Z",
-    "date": "2026-11-20",
-    "scope": "perf(db)",
-    "action": "index contribution records for sub-millisecond query execution",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261120124105-5",
     "timestamp": "2026-11-20T12:41:05Z",
     "date": "2026-11-20",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-08",
     "scope": "fix(runtime)",
     "action": "patch edge-case exception in parallel subagent dispatcher",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261208224923-5",
+    "timestamp": "2026-12-08T22:49:23Z",
+    "date": "2026-12-08",
+    "scope": "feat(hud)",
+    "action": "tune real-time RPG status HUD stats and aura indicators",
     "author": "IshaanYK"
   }
 ]
