@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261120033748-7",
-    "timestamp": "2026-11-20T03:37:48Z",
-    "date": "2026-11-20",
-    "scope": "feat(voice)",
-    "action": "tune low-latency audio stream buffer for conversational agent",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261120034248-8",
     "timestamp": "2026-11-20T03:42:48Z",
     "date": "2026-11-20",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-08",
     "scope": "refactor(pipeline)",
     "action": "streamline asynchronous tool invocation pipeline",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261208112432-9",
+    "timestamp": "2026-12-08T11:24:32Z",
+    "date": "2026-12-08",
+    "scope": "feat(hud)",
+    "action": "tune real-time RPG status HUD stats and aura indicators",
     "author": "IshaanYK"
   }
 ]
