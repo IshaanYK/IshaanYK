@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261121121037-2",
-    "timestamp": "2026-11-21T12:10:37Z",
-    "date": "2026-11-21",
-    "scope": "feat(voice)",
-    "action": "tune low-latency audio stream buffer for conversational agent",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261121121337-3",
     "timestamp": "2026-11-21T12:13:37Z",
     "date": "2026-11-21",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-10",
     "scope": "feat(hud)",
     "action": "tune real-time RPG status HUD stats and aura indicators",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261210194108-7",
+    "timestamp": "2026-12-10T19:41:08Z",
+    "date": "2026-12-10",
+    "scope": "fix(runtime)",
+    "action": "patch edge-case exception in parallel subagent dispatcher",
     "author": "IshaanYK"
   }
 ]
