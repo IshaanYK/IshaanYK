@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261121121337-3",
-    "timestamp": "2026-11-21T12:13:37Z",
-    "date": "2026-11-21",
-    "scope": "refactor(pipeline)",
-    "action": "streamline asynchronous tool invocation pipeline",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261121122338-4",
     "timestamp": "2026-11-21T12:23:38Z",
     "date": "2026-11-21",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-10",
     "scope": "fix(runtime)",
     "action": "patch edge-case exception in parallel subagent dispatcher",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261210194509-8",
+    "timestamp": "2026-12-10T19:45:09Z",
+    "date": "2026-12-10",
+    "scope": "perf(core)",
+    "action": "accelerate token budget compression algorithm",
     "author": "IshaanYK"
   }
 ]
