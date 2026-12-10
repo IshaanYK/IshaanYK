@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261120214710-12",
-    "timestamp": "2026-11-20T21:47:10Z",
-    "date": "2026-11-20",
-    "scope": "feat(hud)",
-    "action": "tune real-time RPG status HUD stats and aura indicators",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261120215411-13",
     "timestamp": "2026-11-20T21:54:11Z",
     "date": "2026-11-20",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-09",
     "scope": "feat(engine)",
     "action": "add adaptive context window compaction for long-running workflows",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261210023702-1",
+    "timestamp": "2026-12-10T02:37:02Z",
+    "date": "2026-12-10",
+    "scope": "chore(build)",
+    "action": "refresh automated asset pipelines and SVG build artifacts",
     "author": "IshaanYK"
   }
 ]
