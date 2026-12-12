@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261121203404-11",
-    "timestamp": "2026-11-21T20:34:04Z",
-    "date": "2026-11-21",
-    "scope": "feat(engine)",
-    "action": "add adaptive context window compaction for long-running workflows",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261121203905-12",
     "timestamp": "2026-11-21T20:39:05Z",
     "date": "2026-11-21",
@@ -3994,6 +3986,14 @@
   {
     "id": "act-20261212024237-4",
     "timestamp": "2026-12-12T02:42:37Z",
+    "date": "2026-12-12",
+    "scope": "feat(agent)",
+    "action": "optimize multi-agent memory indexing and retrieval latency",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261212025237-5",
+    "timestamp": "2026-12-12T02:52:37Z",
     "date": "2026-12-12",
     "scope": "feat(agent)",
     "action": "optimize multi-agent memory indexing and retrieval latency",
