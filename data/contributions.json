@@ -1,22 +1,22 @@
 {
   "username": "IshaanYK",
-  "generated_at": "2026-12-12T20:16:00Z",
+  "generated_at": "2026-12-13T08:56:18Z",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-13"
   },
-  "total_contributions": 35869,
-  "active_days": 139,
-  "avg_per_active_day": 258.1,
+  "total_contributions": 36003,
+  "active_days": 140,
+  "avg_per_active_day": 257.2,
   "current_streak": {
-    "length": 117,
+    "length": 118,
     "start": "2026-08-18",
-    "end": "2026-12-12"
+    "end": "2026-12-13"
   },
   "longest_streak": {
-    "length": 117,
+    "length": 118,
     "start": "2026-08-18",
-    "end": "2026-12-12"
+    "end": "2026-12-13"
   },
   "best_day": {
     "date": "2026-10-17",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 2622
+      "total": 2756
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0
@@ -1559,7 +1531,11 @@
     },
     {
       "date": "2026-12-12",
-      "count": 126
+      "count": 140
+    },
+    {
+      "date": "2026-12-13",
+      "count": 120
     }
   ]
 }
