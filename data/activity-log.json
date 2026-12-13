@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261122070707-9",
-    "timestamp": "2026-11-22T07:07:07Z",
-    "date": "2026-11-22",
-    "scope": "chore(build)",
-    "action": "refresh automated asset pipelines and SVG build artifacts",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261122071308-10",
     "timestamp": "2026-11-22T07:13:08Z",
     "date": "2026-11-22",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-12",
     "scope": "feat(engine)",
     "action": "add adaptive context window compaction for long-running workflows",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261213074212-1",
+    "timestamp": "2026-12-13T07:42:12Z",
+    "date": "2026-12-13",
+    "scope": "chore(deps)",
+    "action": "sync neural embedding dependencies and cache layers",
     "author": "IshaanYK"
   }
 ]
