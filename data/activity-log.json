@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261123020536-4",
-    "timestamp": "2026-11-23T02:05:36Z",
-    "date": "2026-11-23",
-    "scope": "test(eval)",
-    "action": "expand integration test suite for cross-agent communication",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261123021336-5",
     "timestamp": "2026-11-23T02:13:36Z",
     "date": "2026-11-23",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-14",
     "scope": "feat(voice)",
     "action": "tune low-latency audio stream buffer for conversational agent",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261214180430-12",
+    "timestamp": "2026-12-14T18:04:30Z",
+    "date": "2026-12-14",
+    "scope": "test(eval)",
+    "action": "expand integration test suite for cross-agent communication",
     "author": "IshaanYK"
   }
 ]
