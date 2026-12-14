@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261122212247-7",
-    "timestamp": "2026-11-22T21:22:47Z",
-    "date": "2026-11-22",
-    "scope": "test(eval)",
-    "action": "expand integration test suite for cross-agent communication",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261122212947-8",
     "timestamp": "2026-11-22T21:29:47Z",
     "date": "2026-11-22",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-14",
     "scope": "chore(deps)",
     "action": "sync neural embedding dependencies and cache layers",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261214164524-1",
+    "timestamp": "2026-12-14T16:45:24Z",
+    "date": "2026-12-14",
+    "scope": "feat(voice)",
+    "action": "tune low-latency audio stream buffer for conversational agent",
     "author": "IshaanYK"
   }
 ]
