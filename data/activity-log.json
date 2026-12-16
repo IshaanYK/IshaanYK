@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261124024747-9",
-    "timestamp": "2026-11-24T02:47:47Z",
-    "date": "2026-11-24",
-    "scope": "perf(db)",
-    "action": "index contribution records for sub-millisecond query execution",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261124025648-10",
     "timestamp": "2026-11-24T02:56:48Z",
     "date": "2026-11-24",
@@ -3994,6 +3986,14 @@
   {
     "id": "act-20261216173914-1",
     "timestamp": "2026-12-16T17:39:14Z",
+    "date": "2026-12-16",
+    "scope": "fix(runtime)",
+    "action": "patch edge-case exception in parallel subagent dispatcher",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261216174414-2",
+    "timestamp": "2026-12-16T17:44:14Z",
     "date": "2026-12-16",
     "scope": "fix(runtime)",
     "action": "patch edge-case exception in parallel subagent dispatcher",
