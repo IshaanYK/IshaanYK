@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261124022946-6",
-    "timestamp": "2026-11-24T02:29:46Z",
-    "date": "2026-11-24",
-    "scope": "refactor(memory)",
-    "action": "enhance episodic memory pruning and retrieval weights",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261124023646-7",
     "timestamp": "2026-11-24T02:36:46Z",
     "date": "2026-11-24",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-16",
     "scope": "feat(engine)",
     "action": "add adaptive context window compaction for long-running workflows",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261216070258-13",
+    "timestamp": "2026-12-16T07:02:58Z",
+    "date": "2026-12-16",
+    "scope": "perf(db)",
+    "action": "index contribution records for sub-millisecond query execution",
     "author": "IshaanYK"
   }
 ]
