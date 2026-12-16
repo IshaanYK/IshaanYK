@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261123151940-9",
-    "timestamp": "2026-11-23T15:19:40Z",
-    "date": "2026-11-23",
-    "scope": "test(eval)",
-    "action": "expand integration test suite for cross-agent communication",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261123152740-10",
     "timestamp": "2026-11-23T15:27:40Z",
     "date": "2026-11-23",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-16",
     "scope": "perf(core)",
     "action": "accelerate token budget compression algorithm",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261216061654-6",
+    "timestamp": "2026-12-16T06:16:54Z",
+    "date": "2026-12-16",
+    "scope": "feat(engine)",
+    "action": "add adaptive context window compaction for long-running workflows",
     "author": "IshaanYK"
   }
 ]
