@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261125211018-6",
-    "timestamp": "2026-11-25T21:10:18Z",
-    "date": "2026-11-25",
-    "scope": "feat(voice)",
-    "action": "tune low-latency audio stream buffer for conversational agent",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261125211819-7",
     "timestamp": "2026-11-25T21:18:19Z",
     "date": "2026-11-25",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-17",
     "scope": "feat(engine)",
     "action": "add adaptive context window compaction for long-running workflows",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261217163743-6",
+    "timestamp": "2026-12-17T16:37:43Z",
+    "date": "2026-12-17",
+    "scope": "test(eval)",
+    "action": "expand integration test suite for cross-agent communication",
     "author": "IshaanYK"
   }
 ]
