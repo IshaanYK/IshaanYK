@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261125220022-13",
-    "timestamp": "2026-11-25T22:00:22Z",
-    "date": "2026-11-25",
-    "scope": "perf(ui)",
-    "action": "optimize 60fps WebGL canvas draw calls and shader buffers",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261126030832-1",
     "timestamp": "2026-11-26T03:08:32Z",
     "date": "2026-11-26",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-17",
     "scope": "feat(engine)",
     "action": "add adaptive context window compaction for long-running workflows",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261217220741-4",
+    "timestamp": "2026-12-17T22:07:41Z",
+    "date": "2026-12-17",
+    "scope": "refactor(memory)",
+    "action": "enhance episodic memory pruning and retrieval weights",
     "author": "IshaanYK"
   }
 ]
