@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261125213120-9",
-    "timestamp": "2026-11-25T21:31:20Z",
-    "date": "2026-11-25",
-    "scope": "perf(db)",
-    "action": "index contribution records for sub-millisecond query execution",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261125213820-10",
     "timestamp": "2026-11-25T21:38:20Z",
     "date": "2026-11-25",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-17",
     "scope": "chore(deps)",
     "action": "sync neural embedding dependencies and cache layers",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261217165445-9",
+    "timestamp": "2026-12-17T16:54:45Z",
+    "date": "2026-12-17",
+    "scope": "feat(hud)",
+    "action": "tune real-time RPG status HUD stats and aura indicators",
     "author": "IshaanYK"
   }
 ]
