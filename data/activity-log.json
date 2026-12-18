@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261126035636-8",
-    "timestamp": "2026-11-26T03:56:36Z",
-    "date": "2026-11-26",
-    "scope": "chore(build)",
-    "action": "refresh automated asset pipelines and SVG build artifacts",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261126040437-9",
     "timestamp": "2026-11-26T04:04:37Z",
     "date": "2026-11-26",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-18",
     "scope": "feat(hud)",
     "action": "tune real-time RPG status HUD stats and aura indicators",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261218005803-4",
+    "timestamp": "2026-12-18T00:58:03Z",
+    "date": "2026-12-18",
+    "scope": "refactor(memory)",
+    "action": "enhance episodic memory pruning and retrieval weights",
     "author": "IshaanYK"
   }
 ]
