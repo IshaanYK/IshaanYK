@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261126043139-13",
-    "timestamp": "2026-11-26T04:31:39Z",
-    "date": "2026-11-26",
-    "scope": "fix(runtime)",
-    "action": "patch edge-case exception in parallel subagent dispatcher",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261126133458-1",
     "timestamp": "2026-11-26T13:34:58Z",
     "date": "2026-11-26",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-18",
     "scope": "chore(build)",
     "action": "refresh automated asset pipelines and SVG build artifacts",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261218013306-9",
+    "timestamp": "2026-12-18T01:33:06Z",
+    "date": "2026-12-18",
+    "scope": "perf(core)",
+    "action": "accelerate token budget compression algorithm",
     "author": "IshaanYK"
   }
 ]
