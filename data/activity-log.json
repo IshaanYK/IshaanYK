@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261127090545-13",
-    "timestamp": "2026-11-27T09:05:45Z",
-    "date": "2026-11-27",
-    "scope": "fix(telemetry)",
-    "action": "stabilize heartbeat monitoring and background task scheduling",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261127090945-14",
     "timestamp": "2026-11-27T09:09:45Z",
     "date": "2026-11-27",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-18",
     "scope": "feat(engine)",
     "action": "add adaptive context window compaction for long-running workflows",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261218225623-1",
+    "timestamp": "2026-12-18T22:56:23Z",
+    "date": "2026-12-19",
+    "scope": "fix(runtime)",
+    "action": "patch edge-case exception in parallel subagent dispatcher",
     "author": "IshaanYK"
   }
 ]
