@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261128130138-6",
-    "timestamp": "2026-11-28T13:01:38Z",
-    "date": "2026-11-28",
-    "scope": "test(eval)",
-    "action": "expand integration test suite for cross-agent communication",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261128130939-7",
     "timestamp": "2026-11-28T13:09:39Z",
     "date": "2026-11-28",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-19",
     "scope": "refactor(pipeline)",
     "action": "streamline asynchronous tool invocation pipeline",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261219121422-6",
+    "timestamp": "2026-12-19T12:14:22Z",
+    "date": "2026-12-19",
+    "scope": "feat(engine)",
+    "action": "add adaptive context window compaction for long-running workflows",
     "author": "IshaanYK"
   }
 ]
