@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261128130939-7",
-    "timestamp": "2026-11-28T13:09:39Z",
-    "date": "2026-11-28",
-    "scope": "fix(telemetry)",
-    "action": "stabilize heartbeat monitoring and background task scheduling",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261128131539-8",
     "timestamp": "2026-11-28T13:15:39Z",
     "date": "2026-11-28",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-19",
     "scope": "feat(engine)",
     "action": "add adaptive context window compaction for long-running workflows",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261219121922-7",
+    "timestamp": "2026-12-19T12:19:22Z",
+    "date": "2026-12-19",
+    "scope": "perf(db)",
+    "action": "index contribution records for sub-millisecond query execution",
     "author": "IshaanYK"
   }
 ]
