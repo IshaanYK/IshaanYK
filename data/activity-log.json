@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261128024428-7",
-    "timestamp": "2026-11-28T02:44:28Z",
-    "date": "2026-11-28",
-    "scope": "chore(deps)",
-    "action": "sync neural embedding dependencies and cache layers",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261128024928-8",
     "timestamp": "2026-11-28T02:49:28Z",
     "date": "2026-11-28",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-19",
     "scope": "feat(engine)",
     "action": "add adaptive context window compaction for long-running workflows",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261219053358-8",
+    "timestamp": "2026-12-19T05:33:58Z",
+    "date": "2026-12-19",
+    "scope": "test(eval)",
+    "action": "expand integration test suite for cross-agent communication",
     "author": "IshaanYK"
   }
 ]
