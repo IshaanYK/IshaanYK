@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261130022341-2",
-    "timestamp": "2026-11-30T02:23:41Z",
-    "date": "2026-11-30",
-    "scope": "refactor(pipeline)",
-    "action": "streamline asynchronous tool invocation pipeline",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261130023142-3",
     "timestamp": "2026-11-30T02:31:42Z",
     "date": "2026-11-30",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-20",
     "scope": "feat(agent)",
     "action": "optimize multi-agent memory indexing and retrieval latency",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261220142050-4",
+    "timestamp": "2026-12-20T14:20:50Z",
+    "date": "2026-12-20",
+    "scope": "feat(engine)",
+    "action": "add adaptive context window compaction for long-running workflows",
     "author": "IshaanYK"
   }
 ]
