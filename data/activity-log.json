@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261202061306-14",
-    "timestamp": "2026-12-02T06:13:06Z",
-    "date": "2026-12-02",
-    "scope": "feat(voice)",
-    "action": "tune low-latency audio stream buffer for conversational agent",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261203072336-1",
     "timestamp": "2026-12-03T07:23:36Z",
     "date": "2026-12-03",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-21",
     "scope": "chore(deps)",
     "action": "sync neural embedding dependencies and cache layers",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261221162133-10",
+    "timestamp": "2026-12-21T16:21:33Z",
+    "date": "2026-12-21",
+    "scope": "feat(skills)",
+    "action": "register dynamic agent capabilities and custom tooling hooks",
     "author": "IshaanYK"
   }
 ]
