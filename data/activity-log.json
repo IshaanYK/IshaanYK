@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261201071244-7",
-    "timestamp": "2026-12-01T07:12:44Z",
-    "date": "2026-12-01",
-    "scope": "refactor(memory)",
-    "action": "enhance episodic memory pruning and retrieval weights",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261201072144-8",
     "timestamp": "2026-12-01T07:21:44Z",
     "date": "2026-12-01",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-21",
     "scope": "feat(hud)",
     "action": "tune real-time RPG status HUD stats and aura indicators",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261221055909-7",
+    "timestamp": "2026-12-21T05:59:09Z",
+    "date": "2026-12-21",
+    "scope": "fix(runtime)",
+    "action": "patch edge-case exception in parallel subagent dispatcher",
     "author": "IshaanYK"
   }
 ]
