@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261202044959-2",
-    "timestamp": "2026-12-02T04:49:59Z",
-    "date": "2026-12-02",
-    "scope": "fix(telemetry)",
-    "action": "stabilize heartbeat monitoring and background task scheduling",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261202045800-3",
     "timestamp": "2026-12-02T04:58:00Z",
     "date": "2026-12-02",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-21",
     "scope": "feat(hud)",
     "action": "tune real-time RPG status HUD stats and aura indicators",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261221061810-10",
+    "timestamp": "2026-12-21T06:18:10Z",
+    "date": "2026-12-21",
+    "scope": "feat(engine)",
+    "action": "add adaptive context window compaction for long-running workflows",
     "author": "IshaanYK"
   }
 ]
