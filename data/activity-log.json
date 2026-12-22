@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261204151552-8",
-    "timestamp": "2026-12-04T15:15:52Z",
-    "date": "2026-12-04",
-    "scope": "perf(db)",
-    "action": "index contribution records for sub-millisecond query execution",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261204152253-9",
     "timestamp": "2026-12-04T15:22:53Z",
     "date": "2026-12-04",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-22",
     "scope": "chore(deps)",
     "action": "sync neural embedding dependencies and cache layers",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261222144853-2",
+    "timestamp": "2026-12-22T14:48:53Z",
+    "date": "2026-12-22",
+    "scope": "perf(ui)",
+    "action": "optimize 60fps WebGL canvas draw calls and shader buffers",
     "author": "IshaanYK"
   }
 ]
