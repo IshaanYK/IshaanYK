@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261204230643-10",
-    "timestamp": "2026-12-04T23:06:43Z",
-    "date": "2026-12-04",
-    "scope": "chore(build)",
-    "action": "refresh automated asset pipelines and SVG build artifacts",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261204230943-11",
     "timestamp": "2026-12-04T23:09:43Z",
     "date": "2026-12-04",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-22",
     "scope": "feat(engine)",
     "action": "add adaptive context window compaction for long-running workflows",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261222203530-1",
+    "timestamp": "2026-12-22T20:35:30Z",
+    "date": "2026-12-22",
+    "scope": "perf(ui)",
+    "action": "optimize 60fps WebGL canvas draw calls and shader buffers",
     "author": "IshaanYK"
   }
 ]
