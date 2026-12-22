@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261205074609-5",
-    "timestamp": "2026-12-05T07:46:09Z",
-    "date": "2026-12-05",
-    "scope": "refactor(pipeline)",
-    "action": "streamline asynchronous tool invocation pipeline",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261205075309-6",
     "timestamp": "2026-12-05T07:53:09Z",
     "date": "2026-12-05",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-22",
     "scope": "refactor(storage)",
     "action": "refine atomic daily streak state persistence",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261222214135-10",
+    "timestamp": "2026-12-22T21:41:35Z",
+    "date": "2026-12-22",
+    "scope": "feat(hud)",
+    "action": "tune real-time RPG status HUD stats and aura indicators",
     "author": "IshaanYK"
   }
 ]
