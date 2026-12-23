@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261206170745-8",
-    "timestamp": "2026-12-06T17:07:45Z",
-    "date": "2026-12-06",
-    "scope": "feat(engine)",
-    "action": "add adaptive context window compaction for long-running workflows",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261206171546-9",
     "timestamp": "2026-12-06T17:15:46Z",
     "date": "2026-12-06",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-24",
     "scope": "perf(core)",
     "action": "accelerate token budget compression algorithm",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261223235309-5",
+    "timestamp": "2026-12-23T23:53:09Z",
+    "date": "2026-12-24",
+    "scope": "feat(skills)",
+    "action": "register dynamic agent capabilities and custom tooling hooks",
     "author": "IshaanYK"
   }
 ]
