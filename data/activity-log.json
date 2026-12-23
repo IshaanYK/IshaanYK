@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261206000214-3",
-    "timestamp": "2026-12-06T00:02:14Z",
-    "date": "2026-12-06",
-    "scope": "fix(runtime)",
-    "action": "patch edge-case exception in parallel subagent dispatcher",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261206000715-4",
     "timestamp": "2026-12-06T00:07:15Z",
     "date": "2026-12-06",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-23",
     "scope": "refactor(memory)",
     "action": "enhance episodic memory pruning and retrieval weights",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261223111154-7",
+    "timestamp": "2026-12-23T11:11:54Z",
+    "date": "2026-12-23",
+    "scope": "chore(deps)",
+    "action": "sync neural embedding dependencies and cache layers",
     "author": "IshaanYK"
   }
 ]
