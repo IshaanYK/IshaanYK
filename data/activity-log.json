@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261206234846-4",
-    "timestamp": "2026-12-06T23:48:46Z",
-    "date": "2026-12-07",
-    "scope": "feat(skills)",
-    "action": "register dynamic agent capabilities and custom tooling hooks",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261206235547-5",
     "timestamp": "2026-12-06T23:55:47Z",
     "date": "2026-12-07",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-24",
     "scope": "fix(runtime)",
     "action": "patch edge-case exception in parallel subagent dispatcher",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261224004313-12",
+    "timestamp": "2026-12-24T00:43:13Z",
+    "date": "2026-12-24",
+    "scope": "refactor(memory)",
+    "action": "enhance episodic memory pruning and retrieval weights",
     "author": "IshaanYK"
   }
 ]
