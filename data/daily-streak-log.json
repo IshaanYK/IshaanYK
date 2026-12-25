@@ -30604,8 +30604,15 @@
       "quest": "sync neural embedding dependencies and cache layers",
       "scope": "chore(deps)",
       "source": "IshaanYK Autonomous Engine"
+    },
+    {
+      "timestamp": "2026-12-25T14:58:32Z",
+      "date": "2026-12-25",
+      "quest": "add adaptive context window compaction for long-running workflows",
+      "scope": "feat(engine)",
+      "source": "IshaanYK Autonomous Engine"
     }
   ],
-  "last_updated": "2026-12-25T14:51:32Z",
+  "last_updated": "2026-12-25T14:58:32Z",
   "total_active_days": 127
 }
