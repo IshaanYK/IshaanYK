@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261209105458-2",
-    "timestamp": "2026-12-09T10:54:58Z",
-    "date": "2026-12-09",
-    "scope": "feat(engine)",
-    "action": "add adaptive context window compaction for long-running workflows",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261209105958-3",
     "timestamp": "2026-12-09T10:59:58Z",
     "date": "2026-12-09",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-25",
     "scope": "chore(build)",
     "action": "refresh automated asset pipelines and SVG build artifacts",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261225153935-8",
+    "timestamp": "2026-12-25T15:39:35Z",
+    "date": "2026-12-25",
+    "scope": "perf(db)",
+    "action": "index contribution records for sub-millisecond query execution",
     "author": "IshaanYK"
   }
 ]
