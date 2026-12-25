@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261209105958-3",
-    "timestamp": "2026-12-09T10:59:58Z",
-    "date": "2026-12-09",
-    "scope": "chore(deps)",
-    "action": "sync neural embedding dependencies and cache layers",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261209110659-4",
     "timestamp": "2026-12-09T11:06:59Z",
     "date": "2026-12-09",
@@ -3994,6 +3986,14 @@
   {
     "id": "act-20261225153935-8",
     "timestamp": "2026-12-25T15:39:35Z",
+    "date": "2026-12-25",
+    "scope": "perf(db)",
+    "action": "index contribution records for sub-millisecond query execution",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261225154836-9",
+    "timestamp": "2026-12-25T15:48:36Z",
     "date": "2026-12-25",
     "scope": "perf(db)",
     "action": "index contribution records for sub-millisecond query execution",
