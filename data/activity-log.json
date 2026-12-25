@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261209110659-4",
-    "timestamp": "2026-12-09T11:06:59Z",
-    "date": "2026-12-09",
-    "scope": "feat(skills)",
-    "action": "register dynamic agent capabilities and custom tooling hooks",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261209111459-5",
     "timestamp": "2026-12-09T11:14:59Z",
     "date": "2026-12-09",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-25",
     "scope": "perf(db)",
     "action": "index contribution records for sub-millisecond query execution",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261225155437-10",
+    "timestamp": "2026-12-25T15:54:37Z",
+    "date": "2026-12-25",
+    "scope": "perf(ui)",
+    "action": "optimize 60fps WebGL canvas draw calls and shader buffers",
     "author": "IshaanYK"
   }
 ]
