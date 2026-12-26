@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261210194108-7",
-    "timestamp": "2026-12-10T19:41:08Z",
-    "date": "2026-12-10",
-    "scope": "fix(runtime)",
-    "action": "patch edge-case exception in parallel subagent dispatcher",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261210194509-8",
     "timestamp": "2026-12-10T19:45:09Z",
     "date": "2026-12-10",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-26",
     "scope": "feat(skills)",
     "action": "register dynamic agent capabilities and custom tooling hooks",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261226091144-8",
+    "timestamp": "2026-12-26T09:11:44Z",
+    "date": "2026-12-26",
+    "scope": "fix(runtime)",
+    "action": "patch edge-case exception in parallel subagent dispatcher",
     "author": "IshaanYK"
   }
 ]
