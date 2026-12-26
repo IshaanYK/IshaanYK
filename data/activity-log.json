@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261210191806-4",
-    "timestamp": "2026-12-10T19:18:06Z",
-    "date": "2026-12-10",
-    "scope": "perf(core)",
-    "action": "accelerate token budget compression algorithm",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261210192807-5",
     "timestamp": "2026-12-10T19:28:07Z",
     "date": "2026-12-10",
@@ -3994,6 +3986,14 @@
   {
     "id": "act-20261226084341-4",
     "timestamp": "2026-12-26T08:43:41Z",
+    "date": "2026-12-26",
+    "scope": "feat(agent)",
+    "action": "optimize multi-agent memory indexing and retrieval latency",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261226084942-5",
+    "timestamp": "2026-12-26T08:49:42Z",
     "date": "2026-12-26",
     "scope": "feat(agent)",
     "action": "optimize multi-agent memory indexing and retrieval latency",
