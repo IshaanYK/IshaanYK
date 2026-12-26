@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261210201611-12",
-    "timestamp": "2026-12-10T20:16:11Z",
-    "date": "2026-12-10",
-    "scope": "refactor(storage)",
-    "action": "refine atomic daily streak state persistence",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261210202111-13",
     "timestamp": "2026-12-10T20:21:11Z",
     "date": "2026-12-10",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-26",
     "scope": "perf(core)",
     "action": "accelerate token budget compression algorithm",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261226154224-5",
+    "timestamp": "2026-12-26T15:42:24Z",
+    "date": "2026-12-26",
+    "scope": "refactor(storage)",
+    "action": "refine atomic daily streak state persistence",
     "author": "IshaanYK"
   }
 ]
