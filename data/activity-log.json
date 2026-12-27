@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261214164524-1",
-    "timestamp": "2026-12-14T16:45:24Z",
-    "date": "2026-12-14",
-    "scope": "feat(voice)",
-    "action": "tune low-latency audio stream buffer for conversational agent",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261214165524-2",
     "timestamp": "2026-12-14T16:55:24Z",
     "date": "2026-12-14",
@@ -3994,6 +3986,14 @@
   {
     "id": "act-20261227234024-2",
     "timestamp": "2026-12-27T23:40:24Z",
+    "date": "2026-12-28",
+    "scope": "refactor(memory)",
+    "action": "enhance episodic memory pruning and retrieval weights",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261227234324-3",
+    "timestamp": "2026-12-27T23:43:24Z",
     "date": "2026-12-28",
     "scope": "refactor(memory)",
     "action": "enhance episodic memory pruning and retrieval weights",
