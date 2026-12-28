@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261215130031-1",
-    "timestamp": "2026-12-15T13:00:31Z",
-    "date": "2026-12-15",
-    "scope": "feat(skills)",
-    "action": "register dynamic agent capabilities and custom tooling hooks",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261215131032-2",
     "timestamp": "2026-12-15T13:10:32Z",
     "date": "2026-12-15",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-28",
     "scope": "feat(hud)",
     "action": "tune real-time RPG status HUD stats and aura indicators",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261228071757-7",
+    "timestamp": "2026-12-28T07:17:57Z",
+    "date": "2026-12-28",
+    "scope": "feat(engine)",
+    "action": "add adaptive context window compaction for long-running workflows",
     "author": "IshaanYK"
   }
 ]
