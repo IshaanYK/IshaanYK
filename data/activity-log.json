@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261215135935-9",
-    "timestamp": "2026-12-15T13:59:35Z",
-    "date": "2026-12-15",
-    "scope": "feat(voice)",
-    "action": "tune low-latency audio stream buffer for conversational agent",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261215140636-10",
     "timestamp": "2026-12-15T14:06:36Z",
     "date": "2026-12-15",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-28",
     "scope": "docs(readme)",
     "action": "update autonomous agent benchmark metrics and system architecture",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261228183618-6",
+    "timestamp": "2026-12-28T18:36:18Z",
+    "date": "2026-12-28",
+    "scope": "feat(skills)",
+    "action": "register dynamic agent capabilities and custom tooling hooks",
     "author": "IshaanYK"
   }
 ]
