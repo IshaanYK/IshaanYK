@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261217010715-5",
-    "timestamp": "2026-12-17T01:07:15Z",
-    "date": "2026-12-17",
-    "scope": "refactor(storage)",
-    "action": "refine atomic daily streak state persistence",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261217011316-6",
     "timestamp": "2026-12-17T01:13:16Z",
     "date": "2026-12-17",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-29",
     "scope": "refactor(storage)",
     "action": "refine atomic daily streak state persistence",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261229212319-12",
+    "timestamp": "2026-12-29T21:23:19Z",
+    "date": "2026-12-29",
+    "scope": "feat(skills)",
+    "action": "register dynamic agent capabilities and custom tooling hooks",
     "author": "IshaanYK"
   }
 ]
