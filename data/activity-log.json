@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261216182017-7",
-    "timestamp": "2026-12-16T18:20:17Z",
-    "date": "2026-12-16",
-    "scope": "refactor(pipeline)",
-    "action": "streamline asynchronous tool invocation pipeline",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261216182618-8",
     "timestamp": "2026-12-16T18:26:18Z",
     "date": "2026-12-16",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-29",
     "scope": "refactor(memory)",
     "action": "enhance episodic memory pruning and retrieval weights",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261229130955-8",
+    "timestamp": "2026-12-29T13:09:55Z",
+    "date": "2026-12-29",
+    "scope": "feat(voice)",
+    "action": "tune low-latency audio stream buffer for conversational agent",
     "author": "IshaanYK"
   }
 ]
