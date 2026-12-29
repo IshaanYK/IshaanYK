@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261216184719-11",
-    "timestamp": "2026-12-16T18:47:19Z",
-    "date": "2026-12-16",
-    "scope": "perf(ui)",
-    "action": "optimize 60fps WebGL canvas draw calls and shader buffers",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261216185420-12",
     "timestamp": "2026-12-16T18:54:20Z",
     "date": "2026-12-16",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-29",
     "scope": "feat(hud)",
     "action": "tune real-time RPG status HUD stats and aura indicators",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261229202715-4",
+    "timestamp": "2026-12-29T20:27:15Z",
+    "date": "2026-12-29",
+    "scope": "perf(core)",
+    "action": "accelerate token budget compression algorithm",
     "author": "IshaanYK"
   }
 ]
