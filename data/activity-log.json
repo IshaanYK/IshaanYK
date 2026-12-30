@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261217081308-7",
-    "timestamp": "2026-12-17T08:13:08Z",
-    "date": "2026-12-17",
-    "scope": "feat(hud)",
-    "action": "tune real-time RPG status HUD stats and aura indicators",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261217082108-8",
     "timestamp": "2026-12-17T08:21:08Z",
     "date": "2026-12-17",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-30",
     "scope": "fix(runtime)",
     "action": "patch edge-case exception in parallel subagent dispatcher",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261230030248-9",
+    "timestamp": "2026-12-30T03:02:48Z",
+    "date": "2026-12-30",
+    "scope": "feat(engine)",
+    "action": "add adaptive context window compaction for long-running workflows",
     "author": "IshaanYK"
   }
 ]
