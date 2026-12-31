@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261218005803-4",
-    "timestamp": "2026-12-18T00:58:03Z",
-    "date": "2026-12-18",
-    "scope": "refactor(memory)",
-    "action": "enhance episodic memory pruning and retrieval weights",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261218010604-5",
     "timestamp": "2026-12-18T01:06:04Z",
     "date": "2026-12-18",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-31",
     "scope": "feat(hud)",
     "action": "tune real-time RPG status HUD stats and aura indicators",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261231004823-5",
+    "timestamp": "2026-12-31T00:48:23Z",
+    "date": "2026-12-31",
+    "scope": "feat(voice)",
+    "action": "tune low-latency audio stream buffer for conversational agent",
     "author": "IshaanYK"
   }
 ]
