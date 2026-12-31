@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261218202629-9",
-    "timestamp": "2026-12-18T20:26:29Z",
-    "date": "2026-12-18",
-    "scope": "fix(telemetry)",
-    "action": "stabilize heartbeat monitoring and background task scheduling",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261218203529-10",
     "timestamp": "2026-12-18T20:35:29Z",
     "date": "2026-12-18",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-31",
     "scope": "chore(build)",
     "action": "refresh automated asset pipelines and SVG build artifacts",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261231233730-12",
+    "timestamp": "2026-12-31T23:37:30Z",
+    "date": "2026-12-31",
+    "scope": "feat(hud)",
+    "action": "tune real-time RPG status HUD stats and aura indicators",
     "author": "IshaanYK"
   }
 ]
