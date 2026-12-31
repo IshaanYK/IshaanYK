@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261218155440-5",
-    "timestamp": "2026-12-18T15:54:40Z",
-    "date": "2026-12-18",
-    "scope": "fix(runtime)",
-    "action": "patch edge-case exception in parallel subagent dispatcher",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261218155840-6",
     "timestamp": "2026-12-18T15:58:40Z",
     "date": "2026-12-18",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-31",
     "scope": "perf(core)",
     "action": "accelerate token budget compression algorithm",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261231180036-6",
+    "timestamp": "2026-12-31T18:00:36Z",
+    "date": "2026-12-31",
+    "scope": "feat(skills)",
+    "action": "register dynamic agent capabilities and custom tooling hooks",
     "author": "IshaanYK"
   }
 ]
