@@ -1,13 +1,5 @@
 [
   {
-    "id": "act-20261218075005-1",
-    "timestamp": "2026-12-18T07:50:05Z",
-    "date": "2026-12-18",
-    "scope": "feat(engine)",
-    "action": "add adaptive context window compaction for long-running workflows",
-    "author": "IshaanYK"
-  },
-  {
     "id": "act-20261218080106-2",
     "timestamp": "2026-12-18T08:01:06Z",
     "date": "2026-12-18",
@@ -3997,6 +3989,14 @@
     "date": "2026-12-31",
     "scope": "feat(agent)",
     "action": "optimize multi-agent memory indexing and retrieval latency",
+    "author": "IshaanYK"
+  },
+  {
+    "id": "act-20261231085945-3",
+    "timestamp": "2026-12-31T08:59:45Z",
+    "date": "2026-12-31",
+    "scope": "perf(core)",
+    "action": "accelerate token budget compression algorithm",
     "author": "IshaanYK"
   }
 ]
